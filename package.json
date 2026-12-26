@@ -38,7 +38,7 @@
 	},
 	"homepage": "https://github.com/jonkemp/package-utils#readme",
 	"devDependencies": {
-		"@rollup/plugin-commonjs": "^28.0.2",
+		"@rollup/plugin-commonjs": "^29.1.2",
 		"@rollup/plugin-node-resolve": "^16.0.0",
 		"eslint": "^9.19.0",
 		"mocha": "^11.1.0",
